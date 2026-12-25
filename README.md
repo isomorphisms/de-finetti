@@ -33,6 +33,8 @@ Let W be the five cases. Objects in Set/W are families of sets indexed by W. A p
 
 The example stipulates where the experience occurs and leaves its origin open.
 
+[What does the professor see?](saturdays.md) “She works Saturdays” can describe either repayment plan. One of them costs her another Saturday. When does a description lose that difference?
+
 ### What could I learn next?
 
 Call a row **mixed** if P holds in some of its cases and fails in others. Start with the partition above and compare two rules for what observations may reveal.
