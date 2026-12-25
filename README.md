@@ -12,7 +12,7 @@ A possibility can itself be part of a present experience. Consider the change fr
 
 Write **P** for the claim, **C(P)** for experiencing it as possible, and **K** for certainty. The test is whether **K(C(P))** can hold while **K(P)** remains out of reach. Treat C as primitive for now. There is no scale of confidence, forecast, or assumed operation for combining possibilities.
 
-I can entertain the possibility that my impression of someone is wrong. [The face I couldn't have drawn](impression.md) asks what I could have got wrong when I had no exact portrait in mind.
+“There wasn’t exactly a face. Well the inexact face was more or less specific.” [A definite indefinite idea](impression.md) asks how much someone tells us about an expectation by saying how he might be wrong.
 
 ## 1. Families of sets · Set/W
 
@@ -73,6 +73,8 @@ The space V describes **reports**. To study permanence we also need to say which
 | [Modal logic](permanence.md#which-outcomes-count) | □ ranges over every allowed continuation. | Never obtaining a yes still permits a conclusive no. |
 | [Presheaves on histories](permanence.md#presheaves-on-histories) | Arrows record which observations may follow which histories. | Identifying No with ¬Yes would make the permanence formula contradictory. |
 | [Sheaves on observable cases](permanence.md#sheaves-on-observable-cases) | Open sets describe observable regions. | Finite intersections let us retain observations jointly. This can change the answer. |
+
+A separate exercise on [comparing partial views of a photograph](portraits.md) asks [which details have to be seen together](covers.md) given a fixed rule of comparison.
 
 ## Four further candidates
 

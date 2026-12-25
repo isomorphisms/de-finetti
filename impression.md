@@ -1,59 +1,41 @@
-# How could I be wrong about a face I couldn't have drawn?
+# A definite indefinite idea
 
-[Back to the candidate toposes](README.md)
+> I did have a sort of definite indefinite idea of what she looked like.
+>
+> It was incorrect.
+>
+> There wasn’t exactly a face.
+>
+> Well the inexact face was more or less specific.
+>
+> I left open the possibility that her face may have been much uglier than I was expecting.
+>
+> And then I was surprised that the face that actually existed was like movie star beautiful. Not “who” I thought I was talking to.
+>
+> But none of these “possibilities” are like coefficients that can be integrated, added, multiplied against etc.
 
-In the course of a correspondence I formed a fairly specific idea of a face. There was no exact portrait. I left open the possibility that I might find my correspondent much plainer than I expected. When I finally saw the face, I was astonished at how beautiful it was. I knew perfectly well whose face it was. Still, that wasn't who I thought I'd been talking to.
+*The name has been replaced by “she” and punctuation lightly edited.*
 
-In what sense had I been wrong?
+Try changing *There wasn’t exactly a face* to *There wasn’t an exact face*. I’d scarcely notice the edit. Then I’d be inclined to ask which details were vague. In the original I hesitate for a moment over whether to speak of a face at all. By the next sentence it’s *the inexact face*. I know which one he means although he hasn’t described a single feature.
 
-Let P mean “I will find this person much plainer than I expect.” Leaving P open gives us [non-exclusion](README.md), ¬K(¬P). Even if I go further and affirm C(P), it doesn't follow that a much plainer face would **fit** my impression. I can entertain the possibility that my impression is wrong.
+“I thought I might be quite wrong about her looks. And I was.” Put that way, it sounds almost as if he’d seen it coming.
 
-In the other direction, I can recognize a mismatch on seeing a face without having ruled it out beforehand. The surprise concerned my sense of the person. Would an equally beautiful face with a different expression have had the same effect?
+Put back *much uglier than I was expecting*. What was he expecting? In telling us how he might be wrong, how much of an answer has he already given us?
 
-## An experiment we didn't do
+For instance, suppose my friends have been going on for weeks about how beautiful somebody is. By the time they introduce us I might have extravagant expectations of her beauty and still have no idea what she looks like. I could have made exactly the same remark about how wrong I might be. So I still need those first four sentences.
 
-Suppose we could compare different first glimpses of the same photograph with the same earlier impression. Imagine these answers.
+Now it’s easy to write down a pair of possibilities.
 
-| What I see | Does it fit? |
-| --- | --- |
-| Eyes alone | Yes |
-| Mouth alone | Yes |
-| Eyes and mouth together | No |
+> She might be much uglier than I expect.
+>
+> She might be much more beautiful than I expect.
 
-Perhaps it's the way the mouth smiles while the eyes don't.
+I know where I got the second one. I’ve read the ending. Did it occur to him beforehand? His astonishment doesn’t tell me either way. If I write that he gave the second possibility very little weight, I’ve already supplied him with the thought.
 
-Try to account for the three answers by a single hidden portrait. Suppose a glimpse fits when the portrait agrees with the photograph on every visible detail. The first answer requires agreement at the eyes. The second requires agreement at the mouth. That settles the third answer the wrong way.
+Try changing the ending.
 
-The test depends on how we divided up the face. Give the portrait a further entry for *the expression*, visible only when both regions are shown, and a single portrait can again account for all three answers.
+> She was so much more beautiful than I’d imagined. And I thought, of course, that’s her.
 
-## How many portraits would the first rule require?
+I can still hear the astonishment in that version. What have I left out that made him reach for the word *who*?
 
-Return to a fixed finite list of details. A **view** is any subset of them. Count the blank view as fitting. For this one photograph, record just the set of details on which a comparison portrait agrees with it. Call this its **agreement set**. Allow any subset as an agreement set.
-
-Now allow several portraits. A view fits if at least one portrait agrees throughout that view. We can change portraits between comparisons. Within a comparison the same portrait must do all the work.
-
-**Which of the recorded fits can one portrait explain together?** Take their union. If it contains a view already judged to conflict, no one portrait can do it. Otherwise the union itself works as an agreement set. Unasked questions put no constraints on this test.
-
-To find the minimum number of agreement sets, divide the recorded fits into as few groups as possible, keeping each group's union free of recorded conflicts. Each group supplies one agreement set. Conversely, given a representation, assign each recorded fit to any one portrait that accounts for it. The resulting groups pass the test.
-
-Take just three details. Suppose we know only that the eyes, mouth and jaw each fit separately and the whole conflicts. Any two of those fits can share a portrait, but all three cannot. Two agreement sets suffice. Now suppose we also learn that **each pair fits**. We need three agreement sets. Any two distinct pairs together contain the whole, so they must be assigned to different portraits.
-
-## When does a representation exist?
-
-The comparison rule implies a law that a judgment about an expression might well violate.
-
-> If a view conflicts with the impression, every larger view conflicts too.
-
-Equivalently, hiding details preserves fit. A mouth that looks wrong in isolation and right in the context of the eyes would break the law. There is also a difficulty in testing it. Once I've seen the eyes I may remember them even when they're covered up.
-
-**A recorded conflict inside a recorded fit is the only obstruction to a representation.** If no recorded conflict lies inside a recorded fit, put each recorded fit in a group by itself. That already gives a representation.
-
-If we had answers for every view and the law held, we could say more. A fitting view is **maximal** if showing any more would spoil the fit. Every fitting view lies inside a maximal one since there are only finitely many details. Take the maximal fits as agreement sets. They account for every fit and admit no conflict.
-
-Conversely, the portrait accounting for a maximal fit must agree on at least that view. Its entire agreement set fits by the same portrait, so maximality forces equality. **Every representation must include all the maximal fits.** For instance, if the whole conflicts and hiding any one of n details restores fit, the n ways of leaving one out are exactly the agreement sets we need.
-
-We constructed the sets after seeing the photograph. Nothing in the construction requires that anyone ever imagined even one exact portrait. Realizing the agreement sets as actual faces would be a further problem. On a finite collection, any choice of strictly positive weights would give the same answers if we tested whether the matching portraits had positive total weight. The judgments supply no ratios between those weights.
-
-With only the original mismatch, any proper subset of the details would work as a single agreement set. The interesting test comes when we ask what else would have looked right.
-
-[Which details have to be seen together?](covers.md) works out what follows when some comparisons have never been made.
+There’s a difficulty about going back to ask. The person who could tell us what it was like to talk to her before he knew what she looked like has now seen her. “Can you remember being wrong?” and “Can you still call to mind what you thought she looked like?” might get quite different answers.

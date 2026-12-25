@@ -1,6 +1,6 @@
 # Which details have to be seen together?
 
-[The face I couldn't have drawn](impression.md) · [Candidate toposes](README.md)
+[Comparing partial views of a photograph](portraits.md) · [Candidate toposes](README.md)
 
 Suppose I can see the eyes and mouth together in one crop of a photograph, and the eyes and jaw in another. Between them I see everything. Could I dispense with the view of the mouth and jaw together?
 
@@ -41,7 +41,7 @@ For the table above, use eyes with mouth and mouth with jaw. We can leave out ey
 
 Suppose for a moment we knew every verdict. Allow any family of pieces whose union is the view. In particular we can divide each view into individual details. If fit on the pieces always implied fit on the view, then **a view would fit exactly when all its details fit separately**.
 
-Take the set of details that fit separately. That's a single [agreement set](impression.md) representing the whole table. Conversely, one agreement set makes every such division sufficient. So choosing ordinary covers and requiring fit to glue would settle the question of the single portrait before we had looked at a single face.
+Take the set of details that fit separately. That's a single [agreement set](portraits.md) representing the whole table. Conversely, one agreement set makes every such division sufficient. So choosing ordinary covers and requiring fit to glue would settle the question of the single portrait before we had looked at a single face.
 
 ## The topology determined by the comparisons
 
@@ -57,4 +57,4 @@ Adding all subviews of the pieces gives the covering sieves. Any other topology 
 
 We can read the result backwards. **A view of at least two details can be a minimal conflict exactly when it has no sufficient cover by proper parts.** If it can, one piece would have to contain it all. Otherwise its proper parts together cover it and include every possible minimal conflict inside it. The union requirement makes singletons indivisible regardless of their verdict.
 
-In the original encounter we have just the mismatch on the whole and our convention about the blank. Choose any nonempty part and let precisely the views containing it conflict. That part is now the sole minimal conflict. We could even choose the whole. I could have been wrong about the face although **every proper part would have looked right**.
+Suppose the only recorded judgments are that the blank fits and the full photograph conflicts. Choose any nonempty part and let precisely the views containing it conflict. That part is now the sole minimal conflict. We can even choose the whole photograph, in which case every proper part fits.
