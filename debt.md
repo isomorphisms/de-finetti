@@ -72,3 +72,5 @@ At eighteen I can learn what the extra $20,000 puts at stake without yet knowing
 Suppose they tell me in plenty of time. It's the north office. Can I repay $60,000? Yes. And $80,000? Yes. Can I still live down the street from my brother on the south side? Now the answers differ.
 
 I can understand the shortfall down to the dollar and have no safe choice. Or I can sign the right lease by luck without ever having understood the risk. Even watching me put the papers down and give up wouldn't tell you whether I'd exhausted the choices I could name or couldn't think where to begin.
+
+I granted myself the job. [Who can afford $53,000 a year?](tuition.md) takes up the earlier question of what paying for college makes possible.
