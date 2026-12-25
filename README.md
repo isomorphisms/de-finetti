@@ -50,6 +50,10 @@ If we allow only repetitions of the original observation, {c, d} stays just as u
 
 [Background on modal operators in toposes · Awodey, Kishida and Kotzsch](https://arxiv.org/abs/1403.0020)
 
+### How do we go from one claim to another?
+
+[The daily quota](quota.md) starts with a record day. Suppose we know which runs of days the speaker regards as possible, for every finite length. Does that settle whether the speaker thinks the run could go on indefinitely? The answers determine a closure. Requiring every point of that closure to count can cost us the distinction between “could be” and “no idea.”
+
 ## 2. Sheaves on a three-point space · Sh(V)
 
 **Could we observe an affirmation or an exclusion while ignorance stays silent?** Give V the points ?, could and no. Write C and N for the respective singletons {could} and {no}. Take exactly five opens.
