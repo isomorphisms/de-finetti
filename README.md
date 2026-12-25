@@ -12,6 +12,8 @@ A possibility can itself be part of a present experience. Consider the change fr
 
 Write **P** for the claim, **C(P)** for experiencing it as possible, and **K** for certainty. The test is whether **K(C(P))** can hold while **K(P)** remains out of reach. Treat C as primitive for now. There is no scale of confidence, forecast, or assumed operation for combining possibilities.
 
+I can entertain the possibility that my impression of someone is wrong. [The face I couldn't have drawn](impression.md) asks what I could have got wrong when I had no exact portrait in mind.
+
 ## 1. Families of sets · Set/W
 
 **Can ordinary uncertainty account for the difference?** Here is a small model in which it cannot. Imagine five cases grouped by what can be distinguished. A letter names a case. All five can be read as descriptions of the present.
