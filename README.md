@@ -72,6 +72,8 @@ The space V describes **reports**. To study permanence we also need to say which
 | [Presheaves on histories](permanence.md#presheaves-on-histories) | Arrows record which observations may follow which histories. | Identifying No with ¬Yes would make the permanence formula contradictory. |
 | [Sheaves on observable cases](permanence.md#sheaves-on-observable-cases) | Open sets describe observable regions. | Finite intersections let us retain observations jointly. This can change the answer. |
 
+[Reading Hegel after leaving the course](enrollment.md) asks whether the boundary of enrollment is thick. Allowing a reader to say which futures they *cannot* picture can shrink the boundary and give it an interior for the first time.
+
 ## Four further candidates
 
 | Topos | What to try | Limit of the example |
