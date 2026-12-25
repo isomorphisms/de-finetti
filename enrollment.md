@@ -54,6 +54,10 @@ Now allow a reliable negative answer. “I can picture comparing the translation
 
 Suppose leaving also costs me my health coverage. That can make the crossing dreadful without changing a single open above. If the observer can check coverage and it coincides exactly with enrollment, the check works like the roster. If I keep coverage through another source in all four cases, the same yes-or-no check adds no information. The cost of crossing and the thickness calculated here can vary independently.
 
+Now let the loss of coverage change **my** answer. Suppose that after leaving, every Tuesday evening I can picture goes into looking for work with health benefits. Even when reminded of the two activities, I can no longer picture myself doing either. Change just the last entry of row c to “Neither” and leave the observer without access to my insurance records.
+
+With both answers observable, the exact lists now separate {a, c}, {b} and {d}. Each group has a single enrollment status. In fact, “Can you picture comparing the translations?” alone settles enrollment in these four cases. My imaginable future has narrowed and the boundary has vanished. If a thicker wall is supposed to mean a greater loss of imaginable futures on leaving, this definition of thickness fails that test.
+
 ## Which lists of answers matter?
 
 Take any finite menu of imagined activities. Suppose each case has a definite list of the ones the person can picture, and each item can be tested independently without changing that list. With affirmations alone the smallest open neighborhood of a case consists of all cases whose lists contain its list. We can ask about every item on the list and silence adds nothing.
@@ -66,4 +70,4 @@ For sufficiency, take a case in any nonempty open part of the neighborhood. Enla
 
 In the example only d has a maximal list. With explicit negative answers each exact list is observable on its own, so the test concerns just the cases with the same list. The pair b, c now qualifies.
 
-The calculation cannot tell us whether I had to enroll to imagine that Tuesday. Replace c with a history in which a bookseller reads the other translation aloud and I never enroll. Every entry in both boundary columns stays the same. What we lose is the history of carrying something out of the institution.
+The calculation cannot tell us whether I had to enroll to imagine that Tuesday. Return to the original table. Replace c with a history in which a bookseller reads the other translation aloud and I never enroll. Every entry in both boundary columns stays the same. What we lose is the history of carrying something out of the institution.
