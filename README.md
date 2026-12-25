@@ -86,3 +86,12 @@ The space V describes **reports**. To study permanence we also need to say which
 ## Where to start
 
 Compare the two readings of **“no idea.”** Can I tell that I have no idea, or do I simply lack either answer? In the first model I can recognize the whole “no idea” row, since K({c, d}) = {c, d}. The second gives me no observation specific to the undecided point.
+
+## What does it mean for a book to grow on someone?
+
+A reader gets impatient waiting for the news. A few pages later the delay
+is what makes the joke funny. [When did the delay become the joke?](shading.md)
+asks what changed and what the reader's later account could establish.
+[What belongs to the cut?](cuts.md) compares four ways of dividing one
+history. [Continua, histories and contact](continua.md) follows the
+question into topos theory and continuum mechanics.
