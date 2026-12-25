@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which prices fit? · de Finetti</title>
+<style>
+  :root { color: #172e33; background: #fcfaf4; font: 17px/1.45 system-ui, sans-serif;
+          font-variant-numeric: tabular-nums; --inside: #00685d; --outside: #a63718; }
+  body { max-width: 56rem; margin: auto; padding: clamp(1rem, 4vw, 3rem); }
+  h1, h2 { font-family: Georgia, serif; line-height: 1.1; margin: 1.2rem 0 .5rem; }
+  h1 { font-size: clamp(2rem, 6vw, 3.3rem); font-weight: 500; }
+  a, output { color: var(--inside); }
+  p { margin: .6rem 0; max-width: 70ch; }
+  .plot { display: grid; grid-template-columns: 1.6fr 1fr; gap: 1.5rem; align-items: center; }
+  svg { width: 100%; display: block; font: 13px system-ui, sans-serif; fill: currentColor; }
+  .axis { fill: none; stroke: #556568; }
+  .guide { stroke: #a9b5ac; stroke-dasharray: 3 4; }
+  .limit { stroke: var(--inside); fill: #fcfaf4; stroke-width: 2; }
+  label { display: flex; justify-content: space-between; }
+  output { font-weight: 700; }
+  input { width: 100%; min-height: 2rem; accent-color: var(--inside); margin: .1rem 0 .6rem; }
+  button { cursor: pointer; font: inherit; color: inherit; background: transparent; min-height: 2.6rem;
+           border: 1px solid #94a49e; border-radius: .3rem; padding: .3rem .65rem; margin: .25rem .1rem .25rem 0; }
+  button:hover { background: #d6eee2; }
+  table { width: 100%; border-collapse: collapse; text-align: right; }
+  th:first-child { text-align: left; }
+  th, td { padding: .35rem .2rem; border-bottom: 1px solid #bdc9c4; }
+  #verdict { color: var(--inside); }
+  #verdict.bad, td.bad { color: var(--outside); font-weight: 700; }
+  details { margin-top: 1.5rem; font-size: .9rem; }
+  summary { cursor: pointer; }
+  @media (max-width: 42rem) {
+    .plot { grid-template-columns: 1fr; gap: .5rem; }
+    th, td { font-size: .9rem; }
+  }
+</style>
+<main>
+  <a href="ayache.md">What does a second price tell us?</a>
+  <h1>Which prices fit?</h1>
+  <p>A share will finish at 90, 100 or 110. A call pays the amount above 100, if any.
+     Move either price today. In the green interior every terminal value has positive weight.
+     At each edge a portfolio becomes free.</p>
+  <noscript>Enable JavaScript to move the prices and calculate the portfolio costs.</noscript>
+  <div class="plot">
+    <svg viewBox="0 0 400 265" role="img" aria-labelledby="title desc">
+      <title id="title">Share and call prices</title>
+      <desc id="desc">Open triangle with vertices (90, 0), (100, 0) and (110, 10).
+        The vertical slice gives the admissible call prices at the selected share price.</desc>
+      <path class="guide" d="M40 24H360 M40 114H360 M200 24V204 M360 24V204"/>
+      <path class="axis" d="M40 16V204H370"/>
+      <path d="M40 204H200L360 24Z" fill="#c6e8dc" stroke="#00685d" stroke-dasharray="5 3"/>
+      <g text-anchor="end">
+        <text x="32" y="28">10</text>
+        <text x="32" y="118">5</text>
+        <text x="32" y="208">0</text>
+      </g>
+      <text x="49" y="17">Call price</text>
+      <g text-anchor="middle">
+        <text x="40" y="225">90</text>
+        <text x="200" y="225">100</text>
+        <text x="360" y="225">110</text>
+        <text x="200" y="253">Share price</text>
+      </g>
+      <g id="slice">
+        <line id="segment" stroke="#00685d" stroke-width="3"/>
+        <circle id="lower" class="limit" r="4"/>
+        <circle id="upper" class="limit" r="4"/>
+        <circle id="point" stroke="#fcfaf4" stroke-width="2" r="6.5"/>
+      </g>
+    </svg>
+    <div>
+      <label for="share">Share <output id="share-value" for="share"></output></label>
+      <input id="share" type="range" min="90" max="110" step=".25" value="100">
+      <label for="call">Call <output id="call-value" for="call"></output></label>
+      <input id="call" type="range" min="0" max="10" step=".25" value="3">
+      <p id="interval"></p>
+      <button data-call="3">Reset</button>
+      <button data-call="5">On an edge</button>
+      <button data-call="6">Outside</button>
+    </div>
+  </div>
+  <section aria-live="polite" aria-atomic="true">
+    <h2 id="verdict"></h2>
+    <p id="explanation"></p>
+  </section>
+  <p>Each portfolio pays 10 at the indicated share value and zero otherwise.
+     Divide its cost by 10 to read off the corresponding pricing weight.</p>
+  <table>
+    <thead><tr><th>Final share</th><th>90</th><th>100</th><th>110</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Cost</th><td id="cost0"></td><td id="cost1"></td><td id="cost2"></td></tr>
+      <tr><th scope="row">Weight</th><td id="weight0"></td><td id="weight1"></td><td id="weight2"></td></tr>
+    </tbody>
+  </table>
+  <h2>What can change under one fixed rule?</h2>
+  <p>Try the two-day example. Tomorrow we learn A or B. Both get half the weight today.
+     Select each date and compare the weights above. The share stays at 100 throughout.</p>
+  <button data-call="2.5">Today · 2.50</button>
+  <button data-call="1">After A · 1</button>
+  <button data-call="4">After B · 4</button>
+  <p>Only A and B are available tomorrow. Try today’s call at 4 instead.
+     It passes the triangle test. But selling it today and buying it back tomorrow
+     would gain 3 after A and lose nothing after B.</p>
+  <details>
+    <summary>Trading assumptions and arithmetic checks</summary>
+    <p>Prices apply in either direction. All listed outcomes are admissible.
+       Interest, dividends and trading costs are zero. Borrowing and short sales are allowed.
+       The triangle tests a single date against expiry. Tomorrow’s quotes add further constraints.</p>
+    <p id="checks">Checks have not run.</p>
+  </details>
+</main>
+<script>
+"use strict"
+const element = id => document.getElementById(id)
+const share = element("share")
+const call = element("call")
+const finalShares = [90, 100, 110]
+const positions = [
+  "Hold 100 in cash, buy one call and short one share.",
+  "Buy one share, borrow 90 and sell two calls.",
+  "Buy one call."
+]
+
+// Use quarter units for prices and costs. The three positions sum to 10 in cash.
+function costs(shareTicks, callTicks) {
+  return [400 - shareTicks + callTicks, shareTicks - 360 - 2 * callTicks, callTicks]
+}
+
+function draw() {
+  const s = Number(share.value)
+  const v = Number(call.value)
+  const ticks = costs(4 * s, 4 * v)
+  const least = Math.min(...ticks)
+  const witness = ticks.indexOf(least)
+  const inside = least > 0
+  element("share-value").textContent = s.toFixed(2)
+  element("call-value").textContent = v.toFixed(2)
+  const low = Math.max(0, s - 100)
+  const high = (s - 90) / 2
+  element("interval").textContent = low === high
+    ? "No call price makes all three costs positive here."
+    : "The call must lie strictly between " + low + " and " + high + "."
+  const y = price => 204 - 18 * price
+  element("slice").setAttribute("transform", "translate(" + (40 + 16 * (s - 90)) + ",0)")
+  element("segment").setAttribute("y1", y(low))
+  element("segment").setAttribute("y2", y(high))
+  element("lower").setAttribute("cy", y(low))
+  element("upper").setAttribute("cy", y(high))
+  element("point").setAttribute("cy", y(v))
+  element("point").setAttribute("fill", inside ? "#172e33" : "#a63718")
+  for (const [index, cost] of ticks.entries()) {
+    const cell = element("cost" + index)
+    cell.className = cost <= 0 ? "bad" : ""
+    cell.textContent = (cost / 4).toFixed(2)
+    element("weight" + index).textContent = inside ? (cost / 40).toFixed(3) : "—"
+  }
+  const verdict = element("verdict")
+  verdict.className = inside ? "" : "bad"
+  verdict.textContent = inside ? "Inside the triangle" : least === 0 ? "Free portfolio" : "Negative cost"
+  element("explanation").textContent = inside
+    ? "All three portfolios cost something. The same weights reproduce both prices."
+    : positions[witness] + (least === 0 ? " It costs nothing." : " Receive " + (-least / 4).toFixed(2) + " now.")
+      + " Collect 10 if the share ends at " + finalShares[witness] + " and zero otherwise."
+}
+
+for (const input of [share, call]) input.addEventListener("input", draw)
+for (const button of document.querySelectorAll("[data-call]")) {
+  button.addEventListener("click", () => {
+    share.value = "100"
+    call.value = button.dataset.call
+    draw()
+  })
+}
+
+function checkArithmetic() {
+  function requireEqual(actual, expected) {
+    if (actual !== expected) throw new Error(actual + " differs from " + expected)
+  }
+  for (const [row, price] of finalShares.entries()) {
+    const payoffs = costs(4 * price, 4 * Math.max(0, price - 100))
+    payoffs.forEach((payoff, column) => requireEqual(payoff, row === column ? 40 : 0))
+  }
+  let count = 0
+  for (let s = 360; s <= 440; s++) {
+    for (let v = 0; v <= 40; v++) {
+      const [down, middle, up] = costs(s, v)
+      requireEqual(down + middle + up, 40)
+      requireEqual(90 * down + 100 * middle + 110 * up, 10 * s)
+      requireEqual(10 * up, 10 * v)
+      requireEqual(Math.min(down, middle, up) > 0, v > Math.max(0, s - 400) && 2 * v < s - 360)
+      count++
+    }
+  }
+  const newsA = [1, 8, 1]
+  const newsB = [4, 2, 4]
+  const today = newsA.map((weight, i) => weight + newsB[i])
+  for (const [row, price] of [[newsA, 1], [newsB, 4], [today, 2.5]]) {
+    const total = row.reduce((a, b) => a + b)
+    costs(400, 4 * price).forEach((cost, i) => requireEqual(total * cost, 40 * row[i]))
+  }
+  return count
+}
+
+draw()
+const count = checkArithmetic()
+element("checks").textContent = "Checked the three payoffs, both prices and the open interval at all "
+  + count + " slider positions, plus the conditional and initial weights in the two-day example."
+</script>
+</html>
