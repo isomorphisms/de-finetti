@@ -46,6 +46,8 @@ Every present-tense formula built from P, C(P), Boolean connectives and K gives 
 
 If we allow only repetitions of the original observation, {c, d} stays just as undecided as {a, b}. The swap above preserves the partition at every stage. Even knowing that a claim can never be ruled out leaves the difference between “no idea” and “could be” unexplained.
 
+[I'll figure out how to pay it back when I'm a lawyer.](debt.md) I can subtract $60,000 from $80,000. I don't yet know which question to ask about my future job. Learning to ask it can leave every case open.
+
 [Two covered rods](permanence.md) show how to split the very row we occupy while preserving uncertainty in each part.
 
 [Background on modal operators in toposes · Awodey, Kishida and Kotzsch](https://arxiv.org/abs/1403.0020)
