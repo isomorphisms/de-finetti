@@ -31,7 +31,7 @@ Let W be the five cases. Objects in Set/W are families of sets indexed by W. A p
 
 **Why add C?** Swap a with c and b with d. The swap preserves P and the partition, so it preserves every formula built from P, Boolean connectives and K. Yet it sends C(P) to {c, d}. In fact the language defines exactly eight subsets. Its three indivisible pieces are {a, c}, {b, d} and {e}, defined by P, ¬P ∧ ¬K(¬P) and K(¬P) respectively. No union of those pieces gives {a, b}.
 
-The example stipulates where the experience occurs and leaves its origin open.
+The example stipulates where the experience occurs and leaves its origin open. [When did I start dreaming of a shop?](dreamability.md) asks how a question first comes to be part of what I can imagine, even when none of the old answers changes.
 
 ### What could I learn next?
 
