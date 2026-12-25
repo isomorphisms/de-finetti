@@ -71,6 +71,8 @@ With the original table, every beginning is affirmed. A yes for F on the first d
 
 Try keeping only the forced affirmations. Divide the records into those with finitely many R’s and those with infinitely many. Every beginning extends both ways, so neither half gets a forced yes. Their union does. Every individual choice of witnesses giving the table affirmed at least one half.
 
+[What would a disjunction law commit us to?](disjunction.md) works out what we assumed in requiring witnesses.
+
 ## “Now I know she can do it”
 
 Come back to Monday night. Could seeing the weight on the scale have given the overseer his **first** affirmative sense of a possibility?
