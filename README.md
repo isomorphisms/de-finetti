@@ -83,7 +83,7 @@ The space V describes **reports**. To study permanence we also need to say which
 
 [Gro-Tsen’s simplicial example](https://x.com/gro_tsen/status/2134371519652356481) gives the nerve above directly. Color the vertices of a simplex with two colors and forget which is which. Record whether the color changes along each successive edge. These bits recover the coloring up to a global swap. Deleting an interior vertex adds two adjacent bits modulo two, exactly the composition law in the nerve. The group operation belongs to this example. It gives us no reason to add two experiences of possibility.
 
-[Either of us could have had that shift](shifts.md) starts with two mechanics and one job. Listing everyone who could get paid leaves out which people can get paid together. Even knowing every possible payroll leaves open who gets to choose.
+[Either of us could have had that shift](shifts.md) starts with two mechanics and one job. Listing everyone who could get paid leaves out which people can get paid together. Even knowing every possible payroll leaves open who gets to choose. When the unpaid mechanic [asks for grocery money](asking-for-money.md), which facts do we need before we judge him?
 
 ## Where to start
 

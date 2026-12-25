@@ -51,3 +51,5 @@ For any finite table of acts with nonempty sets of outcomes, discard duplicates 
 Suppose the fund requires Ben to ask for work if he can reach the shop. We have just thrown away the very act it asks about.
 
 Let P mean “Ben will get the shift.” The scheduling table alone leaves open whether he experienced this as a live possibility, [C(P)](README.md). And the shop could close, taking the job with it while leaving Ben perfectly able to repair the engine.
+
+[“Can I have sixty dollars for groceries?”](asking-for-money.md) changes the arrangement at the family store while keeping the payroll fixed.
