@@ -48,6 +48,8 @@ If we allow only repetitions of the original observation, {c, d} stays just as u
 
 [Two covered rods](permanence.md) show how to split the very row we occupy while preserving uncertainty in each part.
 
+[Can I get the experience after I buy the degree?](career-continuations.md) Two colleges publish identical transition counts. Only one has a hire who entered without an internship. Which histories can a graph safely identify?
+
 [Background on modal operators in toposes · Awodey, Kishida and Kotzsch](https://arxiv.org/abs/1403.0020)
 
 ## 2. Sheaves on a three-point space · Sh(V)
