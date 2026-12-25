@@ -55,3 +55,5 @@ Conversely, the portrait accounting for a maximal fit must agree on at least tha
 We constructed the sets after seeing the photograph. Nothing in the construction requires that anyone ever imagined even one exact portrait. Realizing the agreement sets as actual faces would be a further problem. On a finite collection, any choice of strictly positive weights would give the same answers if we tested whether the matching portraits had positive total weight. The judgments supply no ratios between those weights.
 
 With only the original mismatch, any proper subset of the details would work as a single agreement set. The interesting test comes when we ask what else would have looked right.
+
+[Which details have to be seen together?](covers.md) works out what follows when some comparisons have never been made.
