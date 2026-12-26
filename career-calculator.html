@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How much of a career must a record remember? · Exact products</title>
+<style>
+:root { color-scheme:light dark; --accent:#066456; --tint:#edf6f3; --rule:#aec5c0 }
+@media(prefers-color-scheme:dark) {
+  :root { --accent:#8ad9c9; --tint:#193535; --rule:#496965 }
+}
+* { box-sizing:border-box }
+body { margin:1.7em auto; padding:0 1em; max-width:43em; font:1rem/1.53 system-ui,sans-serif }
+h1 { font: bold 1.83em/1.18 Georgia,serif }
+h2, a, summary, output { color:var(--accent) }
+aside { padding:.35em 0 1.2em; margin:1.3em 0; border-top:1px solid var(--rule) }
+label { display:block; font-weight:600 }
+input { width:100%; margin:.4em 0 .9em; font:1.13em monospace; padding:.55em; accent-color:var(--accent) }
+button, input { min-height:44px; border:1px solid var(--rule); border-radius:4px }
+button { background:var(--tint); color:var(--accent); font:inherit; padding:.55em .78em; cursor:pointer }
+button:disabled { opacity:.6 }
+table { width:100%; table-layout:fixed; font-variant-numeric:tabular-nums; border-collapse:collapse; text-align:left }
+th,td { padding:.5em .34em; border-bottom:1px solid var(--rule); overflow-wrap:anywhere }
+th { background:var(--tint) }
+#letter_order { font-family:monospace; overflow-wrap:anywhere }
+.btns { display:flex; flex-wrap:wrap; gap:.45em; margin-bottom:1em }
+output { display:block; padding:.65em 0 }
+summary { cursor:pointer }
+pre { overflow-x:auto; padding:.8em; background:var(--tint) }
+</style>
+</head>
+<body>
+<main>
+<h1>How much of a career must a record remember?</h1>
+<p>Every order is available here. Each <b>a</b> changes the leading probability p to ¼ + p/2. Each <b>b</b> resets it to ¼. These are stipulated laws for a prescribed sequence of assignments.</p>
+<p>Rows give the starting role and columns the final role. Compare <b>ab</b> with <b>ba</b>, or try <b>aaa</b> to see why the initial role matters when there is no reset.</p>
+<noscript>Enable JavaScript to compute products locally. The two notes contain the formulas and proofs.</noscript>
+<aside id="calculator" aria-labelledby="lab_title" hidden="hidden">
+<h2 id="lab_title">Move the last b</h2>
+<p>Enter any word of up to 48 letters. Leave it blank for the identity. Move the slider to vary the final run while keeping both credit counts fixed.</p>
+<label for="word">Assignments in order</label>
+<input id="word" type="text" value="aaba" maxlength="48" placeholder="ε" autocomplete="off" autocapitalize="none" spellcheck="false" pattern="[aAbB]*"/>
+<div class="btns">
+<button id="morea" type="button">Add a</button>
+<button id="moreb" type="button">Add b</button>
+<button id="reverse" type="button">Reverse</button>
+<button id="clear" type="button">Clear</button>
+</div>
+<p id="worderror" role="alert" hidden="hidden"></p>
+<div id="values">
+<div id="slider">
+<label for="run" id="run_caption">Final a’s</label>
+<input type="range" id="run" min="0" max="3" value="1" step="1"/>
+</div>
+<div aria-live="polite">
+<p><span id="letter_order"></span> <span id="label"></span></p>
+<table aria-label="Result of direct multiplication">
+<tr><th>Starting role</th><th>Assisting</th><th>Leading</th></tr>
+<tr><td>Assisting</td><td id="aa"></td><td id="al"></td></tr>
+<tr><td>Leading</td><td id="la"></td><td id="ll"></td></tr>
+</table>
+<p id="comparison"></p>
+</div>
+</div>
+</aside>
+<aside id="check" aria-labelledby="check_title" hidden="hidden">
+<h2 id="check_title">Independent arithmetic check</h2>
+<p>Compare all four entries of the integer product with the formula for each word of length 0 through 12. Check the concatenation rule at every cut and count the distinct products at each credit pair. Separately compare the three rotation rules through eight shop shifts, with 2n + 3 field shifts for n shop shifts.</p>
+<button id="verify" type="button" class="primary">Check all 8,191 words</button>
+<output id="status" role="status"></output>
+<details><summary>Inspect the calculation</summary><pre id="source"></pre></details>
+</aside>
+<p><a href="https://github.com/isomorphisms/de-finetti/issues/5">Original problem and assignment table</a></p>
+</main>
+<script id="arithmetic">
+"use strict";
+// Each matrix is [top left, top right, bottom left, bottom right, denominator].
+// All probability calculations use integers. Read from left to right.
+function direct_product(word) {
+  let product = [1n, 0n, 0n, 1n, 1n];
+  for (const letter of word) {
+    const [x,y,z,t,denominator] = product;
+    if (letter === 'a') {
+      product = [3n*x+y, x+3n*y, 3n*z+t, z+3n*t, denominator*4n];
+    } else if (letter === 'b') {
+      product = [3n*(x+y), x+y, 3n*(z+t), z+t, denominator*4n];
+    } else throw new Error('Only a and b are allowed.');
+  }
+  return product;
+}
+function history_record(word) {
+  const last_b = word.lastIndexOf('b');
+  const m = word.split('a').length - 1;
+  return [m, word.length - m, word.length - last_b - 1];
+}
+function from_record([m,n,k]) {
+  if (n === 0) {
+    const half = 2n ** BigInt(m);
+    return [half+1n, half-1n, half-1n, half+1n, 2n*half];
+  }
+  const half = 2n ** BigInt(k+1);
+  return [half+1n, half-1n, half+1n, half-1n, 2n*half];
+}
+function join_records([m,n,k],[r,s,j]) {
+  return [m+r,n+s,s>0 ? j : k+r];
+}
+function fraction(top,bottom) {
+  let a = top, b = bottom;
+  while (b) [a,b] = [b,a%b];
+  return bottom === a ? String(top/a) : String(top/a) + '/' + String(bottom/a);
+}
+function cells(product) {
+  return product.slice(0,4).map(x => fraction(x,product[4]));
+}
+// Shop shifts are b. Compare a fixed short schedule, a fixed choice,
+// and free choice on each rotation, all with 2n+3 field shifts.
+function verify_rotations() {
+  let prefixes = [''];
+  let examined = 0;
+  for (let n=1; n<=8; ++n) {
+    prefixes = prefixes.flatMap(w => [w+'ab',w+'aab']);
+    const one = new Set(), fixed = new Set(), flexible = new Set();
+    for (const prefix of prefixes) {
+      const k = 2*n + 3 - (prefix.length-n);
+      const word = prefix + 'a'.repeat(k);
+      const matrix = cells(direct_product(word));
+      if (k<3 || String(history_record(word))!==String([2*n+3,n,k]))
+        throw new Error('Invalid rotation at '+word);
+      if (String(matrix)!==String(cells(from_record([2*n+3,n,k]))))
+        throw new Error('Rotation product at '+word);
+      if (prefix==='ab'.repeat(n)) one.add(matrix[1]);
+      if (prefix==='ab'.repeat(n) || prefix==='aab'.repeat(n)) fixed.add(matrix[1]);
+      flexible.add(matrix[1]);
+      ++examined;
+    }
+    if (one.size!==1 || fixed.size!==2 || flexible.size!==n+1)
+      throw new Error('Rotation count at '+n);
+    if (n===2 && !['63/128','31/64','15/32'].every(x => flexible.has(x)))
+      throw new Error('Two-rotation example');
+  }
+  return examined;
+}
+function verify() {
+  let total = 0, splits = 0;
+  for (let d=0; d<=12; ++d) {
+    const matrices = new Set(), joint = new Set(), credits = new Map();
+    for (let index=0; index<2**d; ++index) {
+      const word = d ? index.toString(2).padStart(d,'0').replace(/0/g,'a').replace(/1/g,'b') : '';
+      const record = history_record(word);
+      const product = direct_product(word);
+      const formula = from_record(record);
+      for (let i=0; i<4; ++i) {
+        if (product[i]*formula[4] !== formula[i]*product[4])
+          throw new Error('Entry disagrees for ' + word);
+      }
+      for (let cut=0; cut<=d; ++cut) {
+        const left = history_record(word.slice(0,cut));
+        const right = history_record(word.slice(cut));
+        if (String(join_records(left,right)) !== String(record))
+          throw new Error('Concatenation disagrees for ' + word);
+        ++splits;
+      }
+      const key = record.slice(0,2).join(',');
+      const entries = cells(product).join(',');
+      if (!credits.has(key)) credits.set(key,new Set());
+      credits.get(key).add(entries);
+      matrices.add(entries);
+      joint.add(key+'|'+entries);
+      ++total;
+    }
+    for (const [key, products] of credits) {
+      const [m,n] = key.split(',').map(Number);
+      if (products.size !== (n ? m+1 : 1)) throw new Error('Credit counts ' + key);
+    }
+    if (joint.size !== 1+d*(d+1)/2 || credits.size !== d+1 || matrices.size !== d+1)
+      throw new Error('Count disagrees at length ' + d);
+  }
+  return 'All ' + total.toLocaleString('en-US') + ' words and ' + splits.toLocaleString('en-US') +
+    ' splits agree. Each credit pair has the predicted number of products. ' +
+    verify_rotations() + ' rotation schedules also agree.';
+}
+</script>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+function render_word() {
+  const word = el('word').value.toLowerCase();
+  const valid = /^[ab]{0,48}$/.test(word);
+  el('worderror').hidden = valid;
+  el('values').hidden = !valid;
+  el('morea').disabled = el('moreb').disabled = !valid || word.length>=48;
+  el('reverse').disabled = !valid || !word;
+  if (!valid) {
+    el('worderror').textContent = 'Use only a and b, without spaces. Leave the field empty for ε.';
+    return;
+  }
+  const record = history_record(word);
+  const [m,n,k] = record;
+  const matrix = cells(direct_product(word));
+  el('slider').hidden = n===0 || m===0;
+  el('run').max = m;
+  el('run').value = k;
+  el('run_caption').textContent = 'Final a’s · ' + k + ' of ' + m;
+  el('letter_order').textContent = word || 'ε';
+  el('label').textContent = ' · Credits ('+m+', '+n+') · ' + (n ? 'k = '+k : 'no b');
+  ['aa','al','la','ll'].forEach((id,i)=> { el(id).textContent = matrix[i]; });
+  const number = n ? m+1 : 1;
+  el('comparison').textContent = String(matrix)===String(cells(from_record(record))) ?
+      'Direct product and formula agree. ' + (number === 1 ? 'These counts allow one matrix.' :
+      'These counts allow ' + number + ' distinct matrices. The slider selects one word for each.') :
+      'The formula and product disagree.';
+}
+function set_word(value) {
+  el('word').value = value;
+  render_word();
+}
+el('word').oninput = render_word;
+el('morea').onclick = () => set_word(el('word').value+'a');
+el('moreb').onclick = () => set_word(el('word').value+'b');
+el('clear').onclick = () => set_word('');
+el('reverse').onclick = () => set_word([...el('word').value].reverse().join(''));
+el('run').oninput = () => {
+  const [m,n] = history_record(el('word').value.toLowerCase());
+  const k = Number(el('run').value);
+  set_word('a'.repeat(m-k)+'b'.repeat(n)+'a'.repeat(k));
+};
+el('verify').onclick = () => {
+  el('verify').disabled = true;
+  el('status').textContent = 'Checking the products and concatenations…';
+  setTimeout(() => {
+    try { el('status').textContent = verify(); }
+    catch(e) { el('status').textContent = 'Check failed. ' + e.message; }
+    finally { el('verify').disabled = false; }
+  },35);
+};
+el('source').textContent = el('arithmetic').textContent.trim();
+render_word();
+el('calculator').hidden = el('check').hidden = false;
+</script>
+</body>
+</html>

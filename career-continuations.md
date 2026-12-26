@@ -56,6 +56,8 @@ The same formula holds for D. This operation is the **left quotient** by u. It r
 
 If the pairs differ, a word in one set and absent from its counterpart gives a question the vertex would have to answer both ways. If the pairs agree, the quotient formula gives identical pairs after any common next event, and D says which events are admitted. We can therefore use the distinct pairs themselves as vertices. This is the coarsest grouping that preserves those answers. There may be infinitely many vertices. A different goal can require a different grouping.
 
+[Does the same grouping preserve a law for assisting and leading?](career-assignments.md) The two questions can come apart in either direction. [Shift rotations](career-rotations.md) give a test for how much more history to keep when the rules restrict the order of assignments.
+
 The [presheaf on observation histories](permanence.md#presheaves-on-histories) has arrows from extensions to prefixes. Use the same convention for career histories. Put at each h the set of all pairs (A, B) of sets of event words with B ⊆ A. Along the arrow from hu to h, restrict both sets by left quotient by u. The identity and composition checks above give a presheaf. The pairs (D(h), L(h)) form a compatible section. Here a restriction can make a new **immediate** move available. For instance, the one-letter word “placement” may first appear after “degree” has been removed from the front of “degree, placement.”
 
 ## Can I last until the first paycheck?

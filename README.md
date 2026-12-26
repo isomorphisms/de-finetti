@@ -50,6 +50,8 @@ If we allow only repetitions of the original observation, {c, d} stays just as u
 
 [Can I get the experience after I buy the degree?](career-continuations.md) Two colleges publish identical transition counts. Only one has a hire who entered without an internship. Which histories can a graph safely identify?
 
+[How much of a career must a record remember?](career-assignments.md) Two assignments give the same credits in either order, yet the chance of leading differs. [Changing the rotation rules](career-rotations.md) can make one extra bit suffice or make every fixed number of bits insufficient.
+
 [Background on modal operators in toposes · Awodey, Kishida and Kotzsch](https://arxiv.org/abs/1403.0020)
 
 ## 2. Sheaves on a three-point space · Sh(V)
