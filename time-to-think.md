@@ -63,6 +63,8 @@ For this exercise take the written arrangements as complete and carried out as w
 
 A court applying that term could ask the college to name the procedure. I could answer by pointing to a report under which that procedure binds me early, a required countersignature the supervisor can refuse, or the shift assignment that puts me back on the line at ten. To defeat every procedure the college offered, I need an objection to each. A log of final bookings alone leaves the question open. How to decide if the forms are missing would take another rule.
 
+[Can I put those answers on one order?](orders.md) works out which instructions can be combined and what we lose by forgetting when I had to sign.
+
 ## Who chose the question?
 
 Suppose I paid to learn how to write standing instructions. I might insist that filing AB at eight was precisely the exercise of judgment I came for. The refund term would let me take the lesson and get my money back. Both sides can agree on every entry in both tables and on what follows from the term.
