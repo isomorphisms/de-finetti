@@ -86,3 +86,5 @@ The space V describes **reports**. To study permanence we also need to say which
 ## Where to start
 
 Compare the two readings of **“no idea.”** Can I tell that I have no idea, or do I simply lack either answer? In the first model I can recognize the whole “no idea” row, since K({c, d}) = {c, d}. The second gives me no observation specific to the undecided point.
+
+[How long am I allowed to make up my mind?](time-to-think.md) At a quarter past ten I'm still thinking. In one job I have to account for the delay. In another I put the time on the work order. What could a student who paid for a chance to exercise judgment hold the college to?
