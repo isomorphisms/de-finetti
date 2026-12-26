@@ -91,4 +91,4 @@ Compare the two readings of **“no idea.”** Can I tell that I have no idea, o
 
 [The camp office rounds in its own favor](rounding.md). I get the owner to agree to the same rounding rule on every line. [How does she still keep a cent](rounding.md#who-decides-what-counts-as-one-entry) when I cancel in time for a full refund?
 
-[How far does my distrust travel?](distrust.md) I read a signature, form a judgment about the signer and extend it to a stranger. Can I keep the first judgment and drop the second by reconsidering the evidence alone?
+[How far does my distrust travel?](distrust.md) I read a signature, form a judgment about the signer and extend it to a stranger. By [next summer](distrust.md#what-i-remember-next-summer) I can quote the signature exactly. Have I remembered what made me read it that way?
