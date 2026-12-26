@@ -89,6 +89,6 @@ Compare the two readings of **“no idea.”** Can I tell that I have no idea, o
 
 ## What can a record of my conduct tell you?
 
-[The camp office rounds in its own favor](rounding.md). I still pay for a place. I used to let the office settle the account, and now I check every entry. Can those two histories look identical on the books?
+[The camp office rounds in its own favor](rounding.md). I get the owner to agree to the same rounding rule on every line. [How does she still keep a cent](rounding.md#who-decides-what-counts-as-one-entry) when I cancel in time for a full refund?
 
 [How far does my distrust travel?](distrust.md) I read a signature, form a judgment about the signer and extend it to a stranger. Can I keep the first judgment and drop the second by reconsidering the evidence alone?
