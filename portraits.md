@@ -2,7 +2,7 @@
 
 [Candidate toposes](README.md) · [Covers](covers.md)
 
-This exercise starts with a photograph, a fixed standard of comparison and a list of verdicts. It assumes that we can consult that same standard each time we uncover a different part of the photograph. The [account of an inexact face](impression.md) supplies none of these comparisons. Whether the earlier impression could even be recalled after seeing the face is an open question.
+This exercise starts with a photograph, a fixed standard of comparison and a list of verdicts. It assumes that we can consult that same standard each time we uncover a different part of the photograph. The [account of an inexact face](impression.md) supplies none of these comparisons. Even a faithful recollection of the impression needn’t yield a verdict on any particular detail.
 
 Imagine these answers.
 

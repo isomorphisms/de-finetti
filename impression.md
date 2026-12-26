@@ -18,24 +18,20 @@
 
 Try changing *There wasn’t exactly a face* to *There wasn’t an exact face*. I’d scarcely notice the edit. Then I’d be inclined to ask which details were vague. In the original I hesitate for a moment over whether to speak of a face at all. By the next sentence it’s *the inexact face*. I know which one he means although he hasn’t described a single feature.
 
-“I thought I might be quite wrong about her looks. And I was.” Put that way, it sounds almost as if he’d seen it coming.
+Suppose I wake up from a dream and tell you I can only vaguely remember a face. You suggest I shut my eyes and try again while the dream is still fresh. I do, and have to correct myself.
 
-Put back *much uglier than I was expecting*. What was he expecting? In telling us how he might be wrong, how much of an answer has he already given us?
+*I remember it very well. That’s how it was in the dream.*
 
-For instance, suppose my friends have been going on for weeks about how beautiful somebody is. By the time they introduce us I might have extravagant expectations of her beauty and still have no idea what she looks like. I could have made exactly the same remark about how wrong I might be. So I still need those first four sentences.
+There’s a difference between remembering a dream indistinctly and **distinctly remembering something indefinite**. Even a perfect recollection could leave the face just as indefinite. Making it more definite might spoil the likeness.
 
-Now it’s easy to write down a pair of possibilities.
+You ask whether the nose was long. In the effort to answer you I may find myself giving the face a long nose. It would be a mistake to put that nose in a drawing of my dream on the strength of my answer. It would be just as odd to leave a blank in the middle of the face.
 
-> She might be much uglier than I expect.
->
-> She might be much more beautiful than I expect.
+We could try asking sooner. Put the question to me in the dream itself. I’ve had no time to forget the face. Your question may still have made the nose long.
 
-I know where I got the second one. I’ve read the ending. Did it occur to him beforehand? His astonishment doesn’t tell me either way. If I write that he gave the second possibility very little weight, I’ve already supplied him with the thought.
+When the speaker came back to the face he’d imagined during the correspondence, he said that perhaps he could still see roughly what he’d expected. He might have “overlaid” on it the possibility that she would be much uglier. He said he hadn’t overlaid a movie-star face. His surprise alone couldn’t have told us that.
 
-Try changing the ending.
+If I shorten *the possibility that she would be much uglier* to *a much uglier face*, I’ve furnished him with a second face. I don’t know what I would have to put into a picture to get that possibility right.
 
-> She was so much more beautiful than I’d imagined. And I thought, of course, that’s her.
+A faithful recollection might have to preserve **the particular way in which the face was indefinite**.
 
-I can still hear the astonishment in that version. What have I left out that made him reach for the word *who*?
-
-There’s a difficulty about going back to ask. The person who could tell us what it was like to talk to her before he knew what she looked like has now seen her. “Can you remember being wrong?” and “Can you still call to mind what you thought she looked like?” might get quite different answers.
+Suppose I could bring back the face as I remember imagining it, except that the possibility of her being much uglier had gone out of it. Would I have forgotten something I’d thought about the face? Or would I already have got the face itself wrong?

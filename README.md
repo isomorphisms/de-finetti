@@ -12,7 +12,7 @@ A possibility can itself be part of a present experience. Consider the change fr
 
 Write **P** for the claim, **C(P)** for experiencing it as possible, and **K** for certainty. The test is whether **K(C(P))** can hold while **K(P)** remains out of reach. Treat C as primitive for now. There is no scale of confidence, forecast, or assumed operation for combining possibilities.
 
-“There wasn’t exactly a face. Well the inexact face was more or less specific.” [A definite indefinite idea](impression.md) asks how much someone tells us about an expectation by saying how he might be wrong.
+“There wasn’t exactly a face. Well the inexact face was more or less specific.” [A definite indefinite idea](impression.md) asks what it would take to remember just how the face was indefinite.
 
 ## 1. Families of sets · Set/W
 
