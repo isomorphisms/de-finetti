@@ -16,43 +16,70 @@ How can someone so exacting about the proof be so casual about the cost? In this
 
 Ask again four weeks later. Same answer. She’s worked four more Saturdays.
 
-## Where did the extra Saturday go?
+Give them both her time card. Each can read off the dates and hours of all four shifts. She stops at the second one. She remembers looking at the clock at noon, working until she was sure an hour had gone by, then looking up again. It was a quarter past twelve.
+
+“Ten hours,” she says. The professor reads the same line and says the same thing. She’s left out the business about the clock. The professor never had it in mind to leave out.
+
+## Did Saturday enter the advice?
+
+Suppose the student has now told the professor what those fifteen minutes were like. Compare two conversations in which the professor grants the same extension and recommends the same extra year.
+
+| What the professor considers | First conversation | Second conversation |
+| --- | --- | --- |
+| Moving Monday’s deadline | That quarter of an hour | That quarter of an hour |
+| Whether another year is worth the cost | Her first unaided proof | Her first unaided proof and that quarter of an hour |
+
+After either conversation the professor could tell the story about the clock. The relation between questions and particulars differs in one place. Its two projections, the list of questions and the list of particulars, are identical.
+
+In the first conversation the professor thinks of Saturday in granting an extension and gives it no thought in reckoning what school costs. Even “I have no idea whether the proof was worth that Saturday” would bring the two together. We have no grounds here for saying the professor assigned the pain zero weight or judged that some benefit cancelled it out.
+
+## Could she have said no?
 
 At eighteen she could subtract $60,000 from $80,000. She could imagine having to work Saturdays either way. What could she picture herself doing for the extra $20,000?
 
-Suppose we can now point to **one** difference the borrowing made. Pick two consecutive Saturdays. Holding the rest of her budget fixed, she’d work the first either way. Only the larger payment obliges her to work the second. We’ve had to supply this much of her life to make the comparison. Neither balance tells us which shifts she’d need.
+Take the first two Saturdays on her time card. Suppose the factory offers both shifts and pays her before the bill is due. After other expenses, her regular pay and the first Saturday’s wages cover the smaller payment. For the larger payment she needs the second Saturday too. She has no other way to make up the difference.
 
-| Borrowing | Shifts needed in those two weeks | What she pictured at eighteen |
+She might take both shifts either way, glad to put a little money aside if she can. The time cards would match down to the minute. Only under the smaller loan can she turn down the second shift and still pay on time. Knowing that she *could* have said no leaves open whether she *would* have.
+
+Suppose she’d have turned it down. Now we can compare the work she’d do.
+
+| Borrowing | Saturdays worked in those two weeks | What she pictured at eighteen |
 | --- | --- | --- |
 | $60,000 | First Saturday | Work on Saturday |
 | $80,000 | First and second Saturdays | Work on Saturday |
 
 Take the difference first and describe it. We get “work on Saturday.” Describe each arrangement first and take the difference between the two sets of descriptions. We get the empty set. There’s no new *kind* of work. She still has to go in again.
 
-Now let W consist of *all* the shifts needed under the larger loan over the period we want to compare. Assume the shifts needed under the smaller loan form a subset A of W. Call the extra shifts E = W ∖ A. Give each shift a description and write q for the map that forgets everything else. For a set of shifts S, q(S) collects their descriptions, keeping each once however often the work recurs.
+## Can we cross Monday off both lists?
 
-- q(E) gives the descriptions of extra shifts.
-- q(W) ∖ q(A) gives the descriptions that appear for the first time under the larger loan.
+She works the same hours on the following Monday under either loan. Cross Monday off and the whole difference appears to be Saturday.
 
-The second set is contained in the first. **They differ exactly at descriptions shared by an extra shift and a shift she’d work anyway.** Every description in q(W) comes from a shift in A or in E. Removing q(A) therefore leaves exactly the descriptions of extra shifts that never occur in A.
+Suppose her feet are sore by Friday night and it takes her two days off in a row before they stop hurting. With Saturday and Sunday off she starts Monday rested. With only Sunday off her feet hurt before she clocks in. Put that much on the two lists and try the subtraction again.
 
-This is the row calculation from the [five-case model](README.md). Group the shifts by description. A row contributes to the first set if *some* shift in it is extra and to the second if *every* shift in it is extra. Pulling the two sets back to W gives ¬K(¬E) and K(E) respectively. Here K(E) asks whether the description alone guarantees that the shift is extra. The gap consists of the mixed rows.
-
-To make the two operations agree, split each mixed row into the shifts she’d work anyway and the extra ones. This is the coarsest refinement that works. Any successful refinement has to separate every such pair. The refinement can still leave the first extra Saturday indistinguishable from the tenth. Even an exact count leaves open what it feels like to stand through the tenth.
-
-## Did Saturday enter the advice?
-
-Suppose the student has now told the professor about the second Saturday in detail. Compare two conversations in which the professor grants the same extension and recommends the same extra year.
-
-| What the professor considers | First conversation | Second conversation |
+| Record | Appears only with the larger loan | Appears only with the smaller loan |
 | --- | --- | --- |
-| Moving Monday’s deadline | The second Saturday | The second Saturday |
-| Whether another year is worth the cost | Her first unaided proof | Her first unaided proof and the second Saturday |
+| Dates worked | Saturday | Nothing |
+| Date and how she starts the shift | Saturday sore, Monday sore | Monday rested |
 
-Both conversations have the same questions and the same set of particulars. Ask afterward what the student did that Saturday and you can get the same detailed answer. A relation between questions and particulars records **which particular came to mind in connection with which question**. The two relations in the table have identical projections.
+**Part of what Saturday cost her happened on Monday.** We cancelled it when we decided that a date and a pair of clock readings made two shifts the same.
 
-In the first conversation the professor thinks of Saturday in granting an extension and gives it no thought in reckoning what school costs. Even “I have no idea whether the proof was worth that Saturday” would bring the two together. We have no grounds here for saying the professor assigned the pain zero weight or judged that some benefit cancelled it out.
+## What survives the subtraction?
 
-The calculation starts once we supply shifts and descriptions. If the student can’t picture a working week at all, we lack the inputs to that calculation. She might still say, “Repayment could mean hard work.” With P standing for “Repayment will mean hard work,” the [first model](README.md) lets us record C(P) without supplying a single shift.
+In the first comparison we forget *which* Saturday. In the second we keep the date and forget *how she felt*. Now each list of detailed entries contains something the other lacks.
+
+Let A be the set of entries under the smaller loan and B the set under the larger one. Group all the entries in A ∪ B by the description we keep. Write q for the map to descriptions. For a set of entries S, q(S) collects their descriptions, keeping each once however often it occurs.
+
+- q(B ∖ A) describes the entries found only under the larger loan.
+- q(B) ∖ q(A) keeps only descriptions that are new under the larger loan.
+
+The second set is contained in the first. **A description disappears from the difference exactly when it occurs both on an entry in B ∖ A and on some entry in A.** The entry in A might survive unchanged in B, like the first Saturday. Or it might be gone from B, like the rested Monday.
+
+This is the row calculation from the [five-case model](README.md). Put E = B ∖ A. A row contributes to the first set if *some* entry in it belongs to E and to the second if *every* entry does. Indeed, a nonempty row in A ∪ B that misses A lies entirely in B ∖ A. Pulling the two sets back to A ∪ B gives ¬K(¬E) and K(E) respectively. The gap consists of the mixed rows.
+
+To make the operations agree, split each mixed row into entries in E and entries outside E. To get agreement **in both directions**, split each row according to membership in B ∖ A, A ∩ B and A ∖ B, dropping empty pieces. These are the coarsest refinements that work. After splitting, each piece lies wholly inside or wholly outside each difference we’re testing. Joining pieces of the same original row would leave a mixed row for at least one test.
+
+## Who had the details to begin with?
+
+We supplied the time card. We can erase dates from it to get “work on Saturday.” It would be a mistake to conclude that the eighteen-year-old arrived at those words by erasing dates from a week she could picture. She may never have pictured even one afternoon. With P standing for “Repayment will mean hard work,” the [first model](README.md) lets us record C(P) without supplying a single shift.
 
 At eighteen she’s being asked to imagine a working life she’s yet to live. The work missing from the professor’s reckoning is going on now, out of sight.

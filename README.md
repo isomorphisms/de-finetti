@@ -33,7 +33,7 @@ Let W be the five cases. Objects in Set/W are families of sets indexed by W. A p
 
 The example stipulates where the experience occurs and leaves its origin open.
 
-[What does the professor see?](saturdays.md) “She works Saturdays” can describe either repayment plan. One of them costs her another Saturday. When does a description lose that difference?
+[What does the professor see?](saturdays.md) A student and her professor read the same hours off her time card. What comes to mind for each of them in saying “ten hours”? Part of what Saturday costs her happens on Monday.
 
 ### What could I learn next?
 
